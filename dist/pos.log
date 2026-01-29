@@ -1,0 +1,1140 @@
+2025-11-11 11:53:38,495 - INFO - Sample products added to database
+2025-11-11 11:53:38,820 - INFO - Default admin user created: username=admin, password=admin123
+2025-11-11 11:53:38,820 - INFO - Database connected: blocks_cement.db
+2025-11-11 11:53:38,858 - INFO - Comprehensive modern styles configured
+2025-11-11 11:53:40,047 - INFO - Enhanced modern login frame initialized
+2025-11-11 11:53:40,047 - INFO - Login screen initialized
+2025-11-11 11:53:40,171 - INFO - Cleared placeholder for .!frame.!frame.!frame2.!frame.!entry
+2025-11-14 07:38:11,717 - INFO - Database connected: blocks_cement.db
+2025-11-14 07:38:11,749 - INFO - Comprehensive modern styles configured
+2025-11-14 07:38:13,402 - INFO - Enhanced modern login frame initialized
+2025-11-14 07:38:13,403 - INFO - Login screen initialized
+2025-11-14 07:38:13,517 - INFO - Cleared placeholder for .!frame.!frame.!frame2.!frame.!entry
+2025-11-14 07:38:19,679 - INFO - Set placeholder for .!frame.!frame.!frame2.!frame.!entry
+2025-11-14 07:38:19,680 - INFO - Cleared placeholder for .!frame.!frame.!frame2.!frame2.!entry
+2025-11-14 07:38:25,266 - INFO - Set placeholder for .!frame.!frame.!frame2.!frame2.!entry
+2025-11-14 07:38:25,406 - INFO - User lookup for admin: Found
+2025-11-14 07:38:25,707 - INFO - Authentication attempt for admin: Success
+2025-11-14 07:38:26,770 - INFO - User admin logged in successfully
+2025-11-14 07:38:26,888 - INFO - Created card frame: Daily Sales (Last 7 Days)
+2025-11-14 07:38:26,894 - INFO - Created card frame: Monthly Sales (Last 6 Months)
+2025-11-14 07:38:26,899 - INFO - Created card frame: Top Products This Year
+2025-11-14 07:38:26,907 - INFO - Created card frame: Recent Sales
+2025-11-14 07:38:26,913 - INFO - Created card frame: Recent Inventory Changes
+2025-11-14 07:38:26,915 - INFO - Fetched 0 daily sales records for 2025-11-14
+2025-11-14 07:38:26,915 - INFO - Fetched 0 monthly sales records for 2025-11
+2025-11-14 07:38:26,915 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-14 07:38:26,916 - INFO - Fetched 5 products with full details
+2025-11-14 07:38:26,917 - INFO - Fetched 5 products with full details
+2025-11-14 07:38:26,943 - INFO - Fetched 0 daily sales records for 2025-11-08
+2025-11-14 07:38:26,943 - INFO - Fetched 0 daily sales records for 2025-11-09
+2025-11-14 07:38:26,944 - INFO - Fetched 0 daily sales records for 2025-11-10
+2025-11-14 07:38:26,944 - INFO - Fetched 0 daily sales records for 2025-11-11
+2025-11-14 07:38:26,944 - INFO - Fetched 0 daily sales records for 2025-11-12
+2025-11-14 07:38:26,944 - INFO - Fetched 0 daily sales records for 2025-11-13
+2025-11-14 07:38:26,944 - INFO - Fetched 0 daily sales records for 2025-11-14
+2025-11-14 07:38:26,945 - INFO - Fetched 0 monthly sales records for 2025-06
+2025-11-14 07:38:26,945 - INFO - Fetched 0 monthly sales records for 2025-07
+2025-11-14 07:38:26,945 - INFO - Fetched 0 monthly sales records for 2025-08
+2025-11-14 07:38:26,945 - INFO - Fetched 0 monthly sales records for 2025-09
+2025-11-14 07:38:26,945 - INFO - Fetched 0 monthly sales records for 2025-10
+2025-11-14 07:38:26,945 - INFO - Fetched 0 monthly sales records for 2025-11
+2025-11-14 07:38:26,946 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-14 07:38:26,946 - INFO - Fetched 0 recent sales
+2025-11-14 07:38:26,946 - INFO - Fetched 0 inventory logs
+2025-11-14 07:38:26,946 - INFO - Dashboard data refreshed
+2025-11-14 07:38:26,947 - INFO - Dashboard initialized
+2025-11-14 07:38:26,947 - INFO - Dashboard manager initialized
+2025-11-14 07:38:26,958 - INFO - Created card frame:  New Sale
+2025-11-14 07:38:26,986 - INFO - Created card frame:  Recent Sales
+2025-11-14 07:38:26,990 - INFO - Fetched 5 products
+2025-11-14 07:38:26,992 - INFO - Product lookup ID 1: Found
+2025-11-14 07:38:26,993 - INFO - Selected product: 5 inch Solid Block (GH₵5.00, Stock: 0), ID: 1
+2025-11-14 07:38:26,993 - INFO - Sales product dropdown refreshed
+2025-11-14 07:38:26,993 - INFO - Fetched 0 recent sales
+2025-11-14 07:38:26,994 - INFO - Recent sales display refreshed
+2025-11-14 07:38:26,994 - INFO - Modern sales tab UI initialized
+2025-11-14 07:38:26,994 - INFO - Sales manager initialized
+2025-11-14 07:38:26,997 - INFO - Fetched 5 products
+2025-11-14 07:38:26,998 - INFO - Fetched 5 products
+2025-11-14 07:38:27,017 - INFO - Created card frame: 📦 Stock Adjustment
+2025-11-14 07:38:27,098 - INFO - Created card frame: 📊 Current Stock Levels
+2025-11-14 07:38:27,112 - INFO - Fetched 5 stock records
+2025-11-14 07:38:27,112 - INFO - Current stocks display refreshed with filters
+2025-11-14 07:38:27,112 - INFO - Fetched 5 products
+2025-11-14 07:38:27,113 - INFO - Inventory product dropdown refreshed
+2025-11-14 07:38:27,113 - INFO - Modern inventory tab UI initialized
+2025-11-14 07:38:27,113 - INFO - Inventory manager initialized
+2025-11-14 07:38:27,118 - INFO - Fetched 5 products with full details
+2025-11-14 07:38:27,118 - INFO - Fetched 5 products with full details
+2025-11-14 07:38:27,165 - INFO - Created card frame: 🏷️ Product Form
+2025-11-14 07:38:27,200 - INFO - Created card frame: 📦 Products Catalog
+2025-11-14 07:38:27,211 - INFO - Fetched 5 products with full details
+2025-11-14 07:38:27,211 - INFO - Products display refreshed with filters
+2025-11-14 07:38:27,211 - INFO - Modern products tab UI initialized
+2025-11-14 07:38:27,211 - INFO - Products manager initialized
+2025-11-14 07:38:27,461 - INFO - Created card frame:  Quick Reports
+2025-11-14 07:38:27,468 - INFO - Created card frame: Custom Reports
+2025-11-14 07:38:27,492 - INFO - Created card frame:  Report Results
+2025-11-14 07:38:27,497 - INFO - Fetched 5 stock report records
+2025-11-14 07:38:27,497 - INFO - Fetched 5 stock report records
+2025-11-14 07:38:27,498 - INFO - Fetched 5 stock report records
+2025-11-14 07:38:27,498 - INFO - Fetched 5 stock report records
+2025-11-14 07:38:27,498 - INFO - Stock report generated
+2025-11-14 07:38:27,498 - INFO - Modern reports tab UI initialized
+2025-11-14 07:38:27,498 - INFO - Reports manager initialized
+2025-11-14 07:38:27,503 - INFO - Fetched 0 inventory logs
+2025-11-14 07:38:27,507 - INFO - Fetched 0 inventory logs
+2025-11-14 07:38:27,512 - INFO - Fetched 0 inventory logs
+2025-11-14 07:38:27,515 - INFO - Fetched 0 inventory logs
+2025-11-14 07:38:27,531 - INFO - Created card frame: 📋 Adjustment History
+2025-11-14 07:38:27,545 - INFO - Fetched 0 inventory logs
+2025-11-14 07:38:27,545 - INFO - Retrieved 0 logs from database
+2025-11-14 07:38:27,545 - INFO - Enhanced inventory history display refreshed
+2025-11-14 07:38:27,545 - INFO - Modern inventory details tab UI initialized
+2025-11-14 07:38:27,545 - INFO - Inventory details manager initialized
+2025-11-14 07:38:27,826 - INFO - Tab animation applied
+2025-11-14 07:38:27,826 - INFO - Fetched 0 daily sales records for 2025-11-14
+2025-11-14 07:38:27,827 - INFO - Fetched 0 monthly sales records for 2025-11
+2025-11-14 07:38:27,827 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-14 07:38:27,827 - INFO - Fetched 5 products with full details
+2025-11-14 07:38:27,844 - INFO - Fetched 5 products with full details
+2025-11-14 07:38:27,862 - INFO - Fetched 0 daily sales records for 2025-11-08
+2025-11-14 07:38:27,862 - INFO - Fetched 0 daily sales records for 2025-11-09
+2025-11-14 07:38:27,862 - INFO - Fetched 0 daily sales records for 2025-11-10
+2025-11-14 07:38:27,862 - INFO - Fetched 0 daily sales records for 2025-11-11
+2025-11-14 07:38:27,862 - INFO - Fetched 0 daily sales records for 2025-11-12
+2025-11-14 07:38:27,862 - INFO - Fetched 0 daily sales records for 2025-11-13
+2025-11-14 07:38:27,863 - INFO - Fetched 0 daily sales records for 2025-11-14
+2025-11-14 07:38:27,863 - INFO - Fetched 0 monthly sales records for 2025-06
+2025-11-14 07:38:27,863 - INFO - Fetched 0 monthly sales records for 2025-07
+2025-11-14 07:38:27,863 - INFO - Fetched 0 monthly sales records for 2025-08
+2025-11-14 07:38:27,863 - INFO - Fetched 0 monthly sales records for 2025-09
+2025-11-14 07:38:27,863 - INFO - Fetched 0 monthly sales records for 2025-10
+2025-11-14 07:38:27,863 - INFO - Fetched 0 monthly sales records for 2025-11
+2025-11-14 07:38:27,864 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-14 07:38:27,864 - INFO - Fetched 0 recent sales
+2025-11-14 07:38:27,864 - INFO - Fetched 0 inventory logs
+2025-11-14 07:38:27,864 - INFO - Dashboard data refreshed
+2025-11-14 07:38:27,864 - INFO - Dashboard tab displayed
+2025-11-14 07:38:27,864 - INFO - Main application interface initialized
+2025-11-14 07:38:27,864 - WARNING - Login button already destroyed, skipping configure
+2025-11-14 07:38:51,770 - INFO - Tab animation applied
+2025-11-14 07:38:51,771 - INFO - Inventory History tab displayed
+2025-11-14 07:38:53,487 - INFO - Tab animation applied
+2025-11-14 07:38:53,487 - INFO - Reports tab displayed
+2025-11-14 07:39:07,261 - INFO - Tab animation applied
+2025-11-14 07:39:07,262 - INFO - Inventory tab displayed
+2025-11-14 07:39:09,676 - INFO - Tab animation applied
+2025-11-14 07:39:09,677 - INFO - Products tab displayed
+2025-11-14 07:39:12,921 - INFO - Cleared placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame.!entry
+2025-11-14 07:39:12,921 - INFO - Cleared placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame2.!frame2.!entry
+2025-11-14 07:39:12,921 - INFO - Cleared placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame3.!frame.!entry
+2025-11-14 07:39:12,921 - INFO - Selected product for edit: ID 5
+2025-11-14 07:39:19,472 - INFO - Product deleted: ID 5
+2025-11-14 07:39:20,655 - INFO - Product deleted: ID 5
+2025-11-14 07:39:20,655 - INFO - Set placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame.!entry
+2025-11-14 07:39:20,655 - INFO - Set placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame2.!frame2.!entry
+2025-11-14 07:39:20,656 - INFO - Set placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame3.!frame.!entry
+2025-11-14 07:39:20,656 - INFO - Product form cleared
+2025-11-14 07:39:20,656 - INFO - Fetched 4 products with full details
+2025-11-14 07:39:20,656 - INFO - Products display refreshed with filters
+2025-11-14 07:39:20,657 - INFO - Fetched 0 daily sales records for 2025-11-14
+2025-11-14 07:39:20,657 - INFO - Fetched 0 monthly sales records for 2025-11
+2025-11-14 07:39:20,657 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-14 07:39:20,658 - INFO - Fetched 4 products with full details
+2025-11-14 07:39:20,665 - INFO - Fetched 4 products with full details
+2025-11-14 07:39:20,684 - INFO - Fetched 0 daily sales records for 2025-11-08
+2025-11-14 07:39:20,684 - INFO - Fetched 0 daily sales records for 2025-11-09
+2025-11-14 07:39:20,684 - INFO - Fetched 0 daily sales records for 2025-11-10
+2025-11-14 07:39:20,684 - INFO - Fetched 0 daily sales records for 2025-11-11
+2025-11-14 07:39:20,685 - INFO - Fetched 0 daily sales records for 2025-11-12
+2025-11-14 07:39:20,685 - INFO - Fetched 0 daily sales records for 2025-11-13
+2025-11-14 07:39:20,685 - INFO - Fetched 0 daily sales records for 2025-11-14
+2025-11-14 07:39:20,685 - INFO - Fetched 0 monthly sales records for 2025-06
+2025-11-14 07:39:20,685 - INFO - Fetched 0 monthly sales records for 2025-07
+2025-11-14 07:39:20,685 - INFO - Fetched 0 monthly sales records for 2025-08
+2025-11-14 07:39:20,685 - INFO - Fetched 0 monthly sales records for 2025-09
+2025-11-14 07:39:20,686 - INFO - Fetched 0 monthly sales records for 2025-10
+2025-11-14 07:39:20,686 - INFO - Fetched 0 monthly sales records for 2025-11
+2025-11-14 07:39:20,686 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-14 07:39:20,686 - INFO - Fetched 0 recent sales
+2025-11-14 07:39:20,686 - INFO - Fetched 0 inventory logs
+2025-11-14 07:39:20,686 - INFO - Dashboard data refreshed
+2025-11-14 07:39:20,686 - INFO - Fetched 4 stock records
+2025-11-14 07:39:20,686 - INFO - Current stocks display refreshed with filters
+2025-11-14 07:39:20,686 - INFO - Fetched 4 products
+2025-11-14 07:39:20,687 - INFO - Inventory product dropdown refreshed
+2025-11-14 07:39:20,687 - INFO - Fetched 4 products with full details
+2025-11-14 07:39:20,687 - INFO - Products display refreshed with filters
+2025-11-14 07:39:20,687 - INFO - Fetched 0 inventory logs
+2025-11-14 07:39:20,687 - INFO - Retrieved 0 logs from database
+2025-11-14 07:39:20,687 - INFO - Enhanced inventory history display refreshed
+2025-11-14 07:39:20,687 - INFO - Fetched 4 stock report records
+2025-11-14 07:39:20,688 - INFO - Fetched 4 stock report records
+2025-11-14 07:39:20,688 - INFO - Fetched 4 stock report records
+2025-11-14 07:39:20,688 - INFO - Fetched 4 stock report records
+2025-11-14 07:39:20,688 - INFO - Stock report generated
+2025-11-14 07:39:20,688 - INFO - Reports refreshed
+2025-11-14 07:39:20,688 - INFO - Fetched 0 recent sales
+2025-11-14 07:39:20,688 - INFO - Recent sales display refreshed
+2025-11-14 07:39:20,688 - INFO - All managers refreshed
+2025-11-14 07:39:25,316 - INFO - Tab animation applied
+2025-11-14 07:39:25,317 - INFO - Inventory tab displayed
+2025-11-14 07:39:26,532 - INFO - Tab animation applied
+2025-11-14 07:39:26,532 - INFO - Sales tab displayed
+2025-11-14 07:39:29,334 - INFO - Tab animation applied
+2025-11-14 07:39:29,335 - INFO - Fetched 0 daily sales records for 2025-11-14
+2025-11-14 07:39:29,335 - INFO - Fetched 0 monthly sales records for 2025-11
+2025-11-14 07:39:29,335 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-14 07:39:29,336 - INFO - Fetched 4 products with full details
+2025-11-14 07:39:29,349 - INFO - Fetched 4 products with full details
+2025-11-14 07:39:29,370 - INFO - Fetched 0 daily sales records for 2025-11-08
+2025-11-14 07:39:29,371 - INFO - Fetched 0 daily sales records for 2025-11-09
+2025-11-14 07:39:29,371 - INFO - Fetched 0 daily sales records for 2025-11-10
+2025-11-14 07:39:29,371 - INFO - Fetched 0 daily sales records for 2025-11-11
+2025-11-14 07:39:29,371 - INFO - Fetched 0 daily sales records for 2025-11-12
+2025-11-14 07:39:29,372 - INFO - Fetched 0 daily sales records for 2025-11-13
+2025-11-14 07:39:29,372 - INFO - Fetched 0 daily sales records for 2025-11-14
+2025-11-14 07:39:29,372 - INFO - Fetched 0 monthly sales records for 2025-06
+2025-11-14 07:39:29,372 - INFO - Fetched 0 monthly sales records for 2025-07
+2025-11-14 07:39:29,373 - INFO - Fetched 0 monthly sales records for 2025-08
+2025-11-14 07:39:29,373 - INFO - Fetched 0 monthly sales records for 2025-09
+2025-11-14 07:39:29,373 - INFO - Fetched 0 monthly sales records for 2025-10
+2025-11-14 07:39:29,373 - INFO - Fetched 0 monthly sales records for 2025-11
+2025-11-14 07:39:29,374 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-14 07:39:29,374 - INFO - Fetched 0 recent sales
+2025-11-14 07:39:29,374 - INFO - Fetched 0 inventory logs
+2025-11-14 07:39:29,374 - INFO - Dashboard data refreshed
+2025-11-14 07:39:29,374 - INFO - Dashboard tab displayed
+2025-11-14 09:15:22,060 - INFO - Database connected: blocks_cement.db
+2025-11-14 09:15:22,078 - INFO - Comprehensive modern styles configured
+2025-11-14 09:15:23,171 - INFO - Enhanced modern login frame initialized
+2025-11-14 09:15:23,171 - INFO - Login screen initialized
+2025-11-14 09:15:23,266 - INFO - Cleared placeholder for .!frame.!frame.!frame2.!frame.!entry
+2025-11-14 09:15:39,209 - INFO - Set placeholder for .!frame.!frame.!frame2.!frame.!entry
+2025-11-14 09:15:39,209 - INFO - Cleared placeholder for .!frame.!frame.!frame2.!frame2.!entry
+2025-11-14 09:15:55,990 - INFO - Set placeholder for .!frame.!frame.!frame2.!frame2.!entry
+2025-11-14 09:15:56,230 - INFO - User lookup for admin: Found
+2025-11-14 09:15:56,496 - INFO - Authentication attempt for admin: Success
+2025-11-14 09:15:59,153 - INFO - User admin logged in successfully
+2025-11-14 09:15:59,240 - INFO - Created card frame: Daily Sales (Last 7 Days)
+2025-11-14 09:15:59,244 - INFO - Created card frame: Monthly Sales (Last 6 Months)
+2025-11-14 09:15:59,247 - INFO - Created card frame: Top Products This Year
+2025-11-14 09:15:59,253 - INFO - Created card frame: Recent Sales
+2025-11-14 09:15:59,256 - INFO - Created card frame: Recent Inventory Changes
+2025-11-14 09:15:59,257 - INFO - Fetched 0 daily sales records for 2025-11-14
+2025-11-14 09:15:59,258 - INFO - Fetched 0 monthly sales records for 2025-11
+2025-11-14 09:15:59,258 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-14 09:15:59,258 - INFO - Fetched 4 products with full details
+2025-11-14 09:15:59,258 - INFO - Fetched 4 products with full details
+2025-11-14 09:15:59,273 - INFO - Fetched 0 daily sales records for 2025-11-08
+2025-11-14 09:15:59,274 - INFO - Fetched 0 daily sales records for 2025-11-09
+2025-11-14 09:15:59,274 - INFO - Fetched 0 daily sales records for 2025-11-10
+2025-11-14 09:15:59,274 - INFO - Fetched 0 daily sales records for 2025-11-11
+2025-11-14 09:15:59,274 - INFO - Fetched 0 daily sales records for 2025-11-12
+2025-11-14 09:15:59,274 - INFO - Fetched 0 daily sales records for 2025-11-13
+2025-11-14 09:15:59,275 - INFO - Fetched 0 daily sales records for 2025-11-14
+2025-11-14 09:15:59,275 - INFO - Fetched 0 monthly sales records for 2025-06
+2025-11-14 09:15:59,275 - INFO - Fetched 0 monthly sales records for 2025-07
+2025-11-14 09:15:59,275 - INFO - Fetched 0 monthly sales records for 2025-08
+2025-11-14 09:15:59,275 - INFO - Fetched 0 monthly sales records for 2025-09
+2025-11-14 09:15:59,276 - INFO - Fetched 0 monthly sales records for 2025-10
+2025-11-14 09:15:59,276 - INFO - Fetched 0 monthly sales records for 2025-11
+2025-11-14 09:15:59,276 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-14 09:15:59,276 - INFO - Fetched 0 recent sales
+2025-11-14 09:15:59,277 - INFO - Fetched 0 inventory logs
+2025-11-14 09:15:59,277 - INFO - Dashboard data refreshed
+2025-11-14 09:15:59,277 - INFO - Dashboard initialized
+2025-11-14 09:15:59,277 - INFO - Dashboard manager initialized
+2025-11-14 09:15:59,286 - INFO - Created card frame:  New Sale
+2025-11-14 09:15:59,312 - INFO - Created card frame:  Recent Sales
+2025-11-14 09:15:59,316 - INFO - Fetched 4 products
+2025-11-14 09:15:59,317 - INFO - Product lookup ID 1: Found
+2025-11-14 09:15:59,317 - INFO - Selected product: 5 inch Solid Block (GH₵5.00, Stock: 0), ID: 1
+2025-11-14 09:15:59,318 - INFO - Sales product dropdown refreshed
+2025-11-14 09:15:59,318 - INFO - Fetched 0 recent sales
+2025-11-14 09:15:59,318 - INFO - Recent sales display refreshed
+2025-11-14 09:15:59,318 - INFO - Modern sales tab UI initialized
+2025-11-14 09:15:59,318 - INFO - Sales manager initialized
+2025-11-14 09:15:59,323 - INFO - Fetched 4 products
+2025-11-14 09:15:59,323 - INFO - Fetched 4 products
+2025-11-14 09:15:59,342 - INFO - Created card frame: 📦 Stock Adjustment
+2025-11-14 09:15:59,405 - INFO - Created card frame: 📊 Current Stock Levels
+2025-11-14 09:15:59,416 - INFO - Fetched 4 stock records
+2025-11-14 09:15:59,416 - INFO - Current stocks display refreshed with filters
+2025-11-14 09:15:59,417 - INFO - Fetched 4 products
+2025-11-14 09:15:59,417 - INFO - Inventory product dropdown refreshed
+2025-11-14 09:15:59,417 - INFO - Modern inventory tab UI initialized
+2025-11-14 09:15:59,417 - INFO - Inventory manager initialized
+2025-11-14 09:15:59,422 - INFO - Fetched 4 products with full details
+2025-11-14 09:15:59,422 - INFO - Fetched 4 products with full details
+2025-11-14 09:15:59,461 - INFO - Created card frame: 🏷️ Product Form
+2025-11-14 09:15:59,488 - INFO - Created card frame: 📦 Products Catalog
+2025-11-14 09:15:59,500 - INFO - Fetched 4 products with full details
+2025-11-14 09:15:59,500 - INFO - Products display refreshed with filters
+2025-11-14 09:15:59,500 - INFO - Modern products tab UI initialized
+2025-11-14 09:15:59,500 - INFO - Products manager initialized
+2025-11-14 09:15:59,713 - INFO - Created card frame:  Quick Reports
+2025-11-14 09:15:59,719 - INFO - Created card frame: Custom Reports
+2025-11-14 09:15:59,740 - INFO - Created card frame:  Report Results
+2025-11-14 09:15:59,745 - INFO - Fetched 4 stock report records
+2025-11-14 09:15:59,745 - INFO - Fetched 4 stock report records
+2025-11-14 09:15:59,745 - INFO - Fetched 4 stock report records
+2025-11-14 09:15:59,745 - INFO - Fetched 4 stock report records
+2025-11-14 09:15:59,746 - INFO - Stock report generated
+2025-11-14 09:15:59,746 - INFO - Modern reports tab UI initialized
+2025-11-14 09:15:59,746 - INFO - Reports manager initialized
+2025-11-14 09:15:59,750 - INFO - Fetched 0 inventory logs
+2025-11-14 09:15:59,753 - INFO - Fetched 0 inventory logs
+2025-11-14 09:15:59,758 - INFO - Fetched 0 inventory logs
+2025-11-14 09:15:59,762 - INFO - Fetched 0 inventory logs
+2025-11-14 09:15:59,785 - INFO - Created card frame: 📋 Adjustment History
+2025-11-14 09:15:59,796 - INFO - Fetched 0 inventory logs
+2025-11-14 09:15:59,797 - INFO - Retrieved 0 logs from database
+2025-11-14 09:15:59,797 - INFO - Enhanced inventory history display refreshed
+2025-11-14 09:15:59,797 - INFO - Modern inventory details tab UI initialized
+2025-11-14 09:15:59,797 - INFO - Inventory details manager initialized
+2025-11-14 09:16:00,094 - INFO - Tab animation applied
+2025-11-14 09:16:00,095 - INFO - Fetched 0 daily sales records for 2025-11-14
+2025-11-14 09:16:00,095 - INFO - Fetched 0 monthly sales records for 2025-11
+2025-11-14 09:16:00,095 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-14 09:16:00,096 - INFO - Fetched 4 products with full details
+2025-11-14 09:16:00,112 - INFO - Fetched 4 products with full details
+2025-11-14 09:16:00,126 - INFO - Fetched 0 daily sales records for 2025-11-08
+2025-11-14 09:16:00,127 - INFO - Fetched 0 daily sales records for 2025-11-09
+2025-11-14 09:16:00,127 - INFO - Fetched 0 daily sales records for 2025-11-10
+2025-11-14 09:16:00,127 - INFO - Fetched 0 daily sales records for 2025-11-11
+2025-11-14 09:16:00,127 - INFO - Fetched 0 daily sales records for 2025-11-12
+2025-11-14 09:16:00,127 - INFO - Fetched 0 daily sales records for 2025-11-13
+2025-11-14 09:16:00,127 - INFO - Fetched 0 daily sales records for 2025-11-14
+2025-11-14 09:16:00,128 - INFO - Fetched 0 monthly sales records for 2025-06
+2025-11-14 09:16:00,128 - INFO - Fetched 0 monthly sales records for 2025-07
+2025-11-14 09:16:00,128 - INFO - Fetched 0 monthly sales records for 2025-08
+2025-11-14 09:16:00,128 - INFO - Fetched 0 monthly sales records for 2025-09
+2025-11-14 09:16:00,128 - INFO - Fetched 0 monthly sales records for 2025-10
+2025-11-14 09:16:00,128 - INFO - Fetched 0 monthly sales records for 2025-11
+2025-11-14 09:16:00,128 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-14 09:16:00,128 - INFO - Fetched 0 recent sales
+2025-11-14 09:16:00,129 - INFO - Fetched 0 inventory logs
+2025-11-14 09:16:00,129 - INFO - Dashboard data refreshed
+2025-11-14 09:16:00,129 - INFO - Dashboard tab displayed
+2025-11-14 09:16:00,129 - INFO - Main application interface initialized
+2025-11-14 09:16:00,129 - WARNING - Login button already destroyed, skipping configure
+2025-11-14 09:16:39,457 - INFO - Tab animation applied
+2025-11-14 09:16:39,457 - INFO - Sales tab displayed
+2025-11-14 09:16:47,166 - INFO - Tab animation applied
+2025-11-14 09:16:47,166 - INFO - Inventory tab displayed
+2025-11-14 09:16:57,861 - INFO - Product lookup ID 1: Found
+2025-11-14 09:16:57,861 - INFO - Selected product: 5 inch Solid Block (Stock: 0), Current stock: 0
+2025-11-14 09:17:00,694 - INFO - Cleared placeholder for .!frame2.!frame2.!frame3.!frame2.!frame.!frame.!frame3.!frame.!entry
+2025-11-14 09:17:07,953 - INFO - Set placeholder for .!frame2.!frame2.!frame3.!frame2.!frame.!frame.!frame3.!frame.!entry
+2025-11-14 09:17:08,114 - INFO - Product lookup ID 1: Found
+2025-11-14 09:17:08,115 - INFO - Stock updated for product_id 1, change 500
+2025-11-14 09:17:10,612 - INFO - Stock updated: Product ID 1, Change 500, New stock 500
+2025-11-14 09:17:10,613 - INFO - Set placeholder for .!frame2.!frame2.!frame3.!frame2.!frame.!frame.!frame3.!frame.!entry
+2025-11-14 09:17:10,613 - INFO - Set placeholder for .!frame2.!frame2.!frame3.!frame2.!frame.!frame.!frame4.!entry
+2025-11-14 09:17:10,613 - INFO - Fetched 4 stock records
+2025-11-14 09:17:10,614 - INFO - Current stocks display refreshed with filters
+2025-11-14 09:17:10,614 - INFO - Fetched 4 products
+2025-11-14 09:17:10,615 - INFO - Inventory product dropdown refreshed
+2025-11-14 09:17:10,615 - INFO - Fetched 0 daily sales records for 2025-11-14
+2025-11-14 09:17:10,615 - INFO - Fetched 0 monthly sales records for 2025-11
+2025-11-14 09:17:10,615 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-14 09:17:10,615 - INFO - Fetched 4 products with full details
+2025-11-14 09:17:10,622 - INFO - Fetched 4 products with full details
+2025-11-14 09:17:10,636 - INFO - Fetched 0 daily sales records for 2025-11-08
+2025-11-14 09:17:10,637 - INFO - Fetched 0 daily sales records for 2025-11-09
+2025-11-14 09:17:10,637 - INFO - Fetched 0 daily sales records for 2025-11-10
+2025-11-14 09:17:10,637 - INFO - Fetched 0 daily sales records for 2025-11-11
+2025-11-14 09:17:10,637 - INFO - Fetched 0 daily sales records for 2025-11-12
+2025-11-14 09:17:10,638 - INFO - Fetched 0 daily sales records for 2025-11-13
+2025-11-14 09:17:10,638 - INFO - Fetched 0 daily sales records for 2025-11-14
+2025-11-14 09:17:10,638 - INFO - Fetched 0 monthly sales records for 2025-06
+2025-11-14 09:17:10,638 - INFO - Fetched 0 monthly sales records for 2025-07
+2025-11-14 09:17:10,638 - INFO - Fetched 0 monthly sales records for 2025-08
+2025-11-14 09:17:10,639 - INFO - Fetched 0 monthly sales records for 2025-09
+2025-11-14 09:17:10,639 - INFO - Fetched 0 monthly sales records for 2025-10
+2025-11-14 09:17:10,639 - INFO - Fetched 0 monthly sales records for 2025-11
+2025-11-14 09:17:10,639 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-14 09:17:10,639 - INFO - Fetched 0 recent sales
+2025-11-14 09:17:10,640 - INFO - Fetched 1 inventory logs
+2025-11-14 09:17:10,640 - INFO - Dashboard data refreshed
+2025-11-14 09:17:10,640 - INFO - Fetched 4 stock records
+2025-11-14 09:17:10,640 - INFO - Current stocks display refreshed with filters
+2025-11-14 09:17:10,640 - INFO - Fetched 4 products
+2025-11-14 09:17:10,641 - INFO - Inventory product dropdown refreshed
+2025-11-14 09:17:10,641 - INFO - Fetched 4 products with full details
+2025-11-14 09:17:10,641 - INFO - Products display refreshed with filters
+2025-11-14 09:17:10,641 - INFO - Fetched 1 inventory logs
+2025-11-14 09:17:10,642 - INFO - Retrieved 1 logs from database
+2025-11-14 09:17:10,642 - INFO - Sample log entry: (1, '5 inch Solid Block', 500, '', '2025-11-14 09:17:08'), Length: 5
+2025-11-14 09:17:10,642 - INFO - Enhanced inventory history display refreshed
+2025-11-14 09:17:10,642 - INFO - Fetched 4 stock report records
+2025-11-14 09:17:10,643 - INFO - Fetched 4 stock report records
+2025-11-14 09:17:10,643 - INFO - Fetched 4 stock report records
+2025-11-14 09:17:10,643 - INFO - Fetched 4 stock report records
+2025-11-14 09:17:10,644 - INFO - Stock report generated
+2025-11-14 09:17:10,644 - INFO - Reports refreshed
+2025-11-14 09:17:10,644 - INFO - Fetched 0 recent sales
+2025-11-14 09:17:10,644 - INFO - Recent sales display refreshed
+2025-11-14 09:17:10,644 - INFO - All managers refreshed
+2025-11-14 09:17:19,936 - INFO - Tab animation applied
+2025-11-14 09:17:19,936 - INFO - Sales tab displayed
+2025-11-14 09:17:25,712 - INFO - Product lookup ID 1: Found
+2025-11-14 09:17:25,712 - INFO - Selected product: 5 inch Solid Block (GH₵5.00, Stock: 0), ID: 1
+2025-11-14 09:17:29,529 - INFO - Cleared placeholder for .!frame2.!frame2.!frame2.!frame2.!frame.!frame.!frame3.!entry
+2025-11-14 09:17:39,363 - INFO - Set placeholder for .!frame2.!frame2.!frame2.!frame2.!frame.!frame.!frame3.!entry
+2025-11-14 09:17:39,523 - INFO - Product lookup ID 1: Found
+2025-11-14 09:17:39,524 - INFO - Sale recorded for product_id 1, quantity 200, stock reduced
+2025-11-14 09:17:39,524 - INFO - Sale completed: Product ID 1, Quantity 200, Total GH₵1000.00, New stock 300
+2025-11-14 09:17:44,311 - INFO - Set placeholder for .!frame2.!frame2.!frame2.!frame2.!frame.!frame.!frame3.!entry
+2025-11-14 09:17:44,311 - INFO - Fetched 4 products
+2025-11-14 09:17:44,311 - INFO - Product lookup ID 1: Found
+2025-11-14 09:17:44,312 - INFO - Selected product: 5 inch Solid Block (GH₵5.00, Stock: 300), ID: 1
+2025-11-14 09:17:44,312 - INFO - Sales product dropdown refreshed
+2025-11-14 09:17:44,313 - INFO - Fetched 1 recent sales
+2025-11-14 09:17:44,313 - INFO - Recent sales display refreshed
+2025-11-14 09:17:44,314 - INFO - Fetched 1 daily sales records for 2025-11-14
+2025-11-14 09:17:44,314 - INFO - Fetched 1 monthly sales records for 2025-11
+2025-11-14 09:17:44,315 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-14 09:17:44,315 - INFO - Fetched 4 products with full details
+2025-11-14 09:17:44,319 - INFO - Fetched 4 products with full details
+2025-11-14 09:17:44,339 - INFO - Fetched 0 daily sales records for 2025-11-08
+2025-11-14 09:17:44,340 - INFO - Fetched 0 daily sales records for 2025-11-09
+2025-11-14 09:17:44,340 - INFO - Fetched 0 daily sales records for 2025-11-10
+2025-11-14 09:17:44,340 - INFO - Fetched 0 daily sales records for 2025-11-11
+2025-11-14 09:17:44,340 - INFO - Fetched 0 daily sales records for 2025-11-12
+2025-11-14 09:17:44,340 - INFO - Fetched 0 daily sales records for 2025-11-13
+2025-11-14 09:17:44,341 - INFO - Fetched 1 daily sales records for 2025-11-14
+2025-11-14 09:17:44,341 - INFO - Fetched 0 monthly sales records for 2025-06
+2025-11-14 09:17:44,341 - INFO - Fetched 0 monthly sales records for 2025-07
+2025-11-14 09:17:44,341 - INFO - Fetched 0 monthly sales records for 2025-08
+2025-11-14 09:17:44,342 - INFO - Fetched 0 monthly sales records for 2025-09
+2025-11-14 09:17:44,342 - INFO - Fetched 0 monthly sales records for 2025-10
+2025-11-14 09:17:44,342 - INFO - Fetched 1 monthly sales records for 2025-11
+2025-11-14 09:17:44,342 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-14 09:17:44,342 - INFO - Fetched 1 recent sales
+2025-11-14 09:17:44,343 - INFO - Fetched 1 inventory logs
+2025-11-14 09:17:44,343 - INFO - Dashboard data refreshed
+2025-11-14 09:17:44,343 - INFO - Fetched 4 stock records
+2025-11-14 09:17:44,343 - INFO - Current stocks display refreshed with filters
+2025-11-14 09:17:44,344 - INFO - Fetched 4 products
+2025-11-14 09:17:44,344 - INFO - Inventory product dropdown refreshed
+2025-11-14 09:17:44,344 - INFO - Fetched 4 products with full details
+2025-11-14 09:17:44,345 - INFO - Products display refreshed with filters
+2025-11-14 09:17:44,345 - INFO - Fetched 1 inventory logs
+2025-11-14 09:17:44,345 - INFO - Retrieved 1 logs from database
+2025-11-14 09:17:44,345 - INFO - Sample log entry: (1, '5 inch Solid Block', 500, '', '2025-11-14 09:17:08'), Length: 5
+2025-11-14 09:17:44,345 - INFO - Enhanced inventory history display refreshed
+2025-11-14 09:17:44,346 - INFO - Fetched 4 stock report records
+2025-11-14 09:17:44,346 - INFO - Fetched 4 stock report records
+2025-11-14 09:17:44,347 - INFO - Fetched 4 stock report records
+2025-11-14 09:17:44,347 - INFO - Fetched 4 stock report records
+2025-11-14 09:17:44,347 - INFO - Stock report generated
+2025-11-14 09:17:44,347 - INFO - Reports refreshed
+2025-11-14 09:17:44,347 - INFO - Fetched 1 recent sales
+2025-11-14 09:17:44,347 - INFO - Recent sales display refreshed
+2025-11-14 09:17:44,347 - INFO - All managers refreshed
+2025-11-14 09:17:46,357 - INFO - Tab animation applied
+2025-11-14 09:17:46,357 - INFO - Fetched 1 daily sales records for 2025-11-14
+2025-11-14 09:17:46,357 - INFO - Fetched 1 monthly sales records for 2025-11
+2025-11-14 09:17:46,358 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-14 09:17:46,358 - INFO - Fetched 4 products with full details
+2025-11-14 09:17:46,372 - INFO - Fetched 4 products with full details
+2025-11-14 09:17:46,386 - INFO - Fetched 0 daily sales records for 2025-11-08
+2025-11-14 09:17:46,386 - INFO - Fetched 0 daily sales records for 2025-11-09
+2025-11-14 09:17:46,386 - INFO - Fetched 0 daily sales records for 2025-11-10
+2025-11-14 09:17:46,386 - INFO - Fetched 0 daily sales records for 2025-11-11
+2025-11-14 09:17:46,387 - INFO - Fetched 0 daily sales records for 2025-11-12
+2025-11-14 09:17:46,387 - INFO - Fetched 0 daily sales records for 2025-11-13
+2025-11-14 09:17:46,387 - INFO - Fetched 1 daily sales records for 2025-11-14
+2025-11-14 09:17:46,387 - INFO - Fetched 0 monthly sales records for 2025-06
+2025-11-14 09:17:46,387 - INFO - Fetched 0 monthly sales records for 2025-07
+2025-11-14 09:17:46,387 - INFO - Fetched 0 monthly sales records for 2025-08
+2025-11-14 09:17:46,388 - INFO - Fetched 0 monthly sales records for 2025-09
+2025-11-14 09:17:46,388 - INFO - Fetched 0 monthly sales records for 2025-10
+2025-11-14 09:17:46,388 - INFO - Fetched 1 monthly sales records for 2025-11
+2025-11-14 09:17:46,388 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-14 09:17:46,388 - INFO - Fetched 1 recent sales
+2025-11-14 09:17:46,388 - INFO - Fetched 1 inventory logs
+2025-11-14 09:17:46,389 - INFO - Dashboard data refreshed
+2025-11-14 09:17:46,389 - INFO - Dashboard tab displayed
+2025-11-14 09:17:57,687 - INFO - Tab animation applied
+2025-11-14 09:17:57,687 - INFO - Products tab displayed
+2025-11-14 09:17:59,818 - INFO - Cleared placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame.!entry
+2025-11-14 09:18:11,389 - INFO - Set placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame.!entry
+2025-11-14 09:18:18,350 - INFO - Cleared placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame2.!frame2.!entry
+2025-11-14 09:18:24,758 - INFO - Set placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame2.!frame2.!entry
+2025-11-14 09:18:24,759 - INFO - Cleared placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame3.!frame.!entry
+2025-11-14 09:18:35,475 - INFO - Set placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame3.!frame.!entry
+2025-11-14 09:18:35,475 - INFO - Cleared placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame2.!frame2.!entry
+2025-11-14 09:18:56,153 - INFO - Set placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame2.!frame2.!entry
+2025-11-14 09:18:56,275 - INFO - Product added: sol cement
+2025-11-14 09:18:58,269 - INFO - Product added: sol cement
+2025-11-14 09:18:58,269 - INFO - Set placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame.!entry
+2025-11-14 09:18:58,269 - INFO - Set placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame2.!frame2.!entry
+2025-11-14 09:18:58,269 - INFO - Set placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame3.!frame.!entry
+2025-11-14 09:18:58,270 - INFO - Product form cleared
+2025-11-14 09:18:58,270 - INFO - Fetched 5 products with full details
+2025-11-14 09:18:58,270 - INFO - Products display refreshed with filters
+2025-11-14 09:18:58,271 - INFO - Fetched 1 daily sales records for 2025-11-14
+2025-11-14 09:18:58,271 - INFO - Fetched 1 monthly sales records for 2025-11
+2025-11-14 09:18:58,271 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-14 09:18:58,271 - INFO - Fetched 5 products with full details
+2025-11-14 09:18:58,276 - INFO - Fetched 5 products with full details
+2025-11-14 09:18:58,293 - INFO - Fetched 0 daily sales records for 2025-11-08
+2025-11-14 09:18:58,293 - INFO - Fetched 0 daily sales records for 2025-11-09
+2025-11-14 09:18:58,293 - INFO - Fetched 0 daily sales records for 2025-11-10
+2025-11-14 09:18:58,294 - INFO - Fetched 0 daily sales records for 2025-11-11
+2025-11-14 09:18:58,294 - INFO - Fetched 0 daily sales records for 2025-11-12
+2025-11-14 09:18:58,294 - INFO - Fetched 0 daily sales records for 2025-11-13
+2025-11-14 09:18:58,294 - INFO - Fetched 1 daily sales records for 2025-11-14
+2025-11-14 09:18:58,294 - INFO - Fetched 0 monthly sales records for 2025-06
+2025-11-14 09:18:58,294 - INFO - Fetched 0 monthly sales records for 2025-07
+2025-11-14 09:18:58,294 - INFO - Fetched 0 monthly sales records for 2025-08
+2025-11-14 09:18:58,294 - INFO - Fetched 0 monthly sales records for 2025-09
+2025-11-14 09:18:58,295 - INFO - Fetched 0 monthly sales records for 2025-10
+2025-11-14 09:18:58,295 - INFO - Fetched 1 monthly sales records for 2025-11
+2025-11-14 09:18:58,295 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-14 09:18:58,295 - INFO - Fetched 1 recent sales
+2025-11-14 09:18:58,295 - INFO - Fetched 1 inventory logs
+2025-11-14 09:18:58,295 - INFO - Dashboard data refreshed
+2025-11-14 09:18:58,295 - INFO - Fetched 5 stock records
+2025-11-14 09:18:58,296 - INFO - Current stocks display refreshed with filters
+2025-11-14 09:18:58,296 - INFO - Fetched 5 products
+2025-11-14 09:18:58,296 - INFO - Inventory product dropdown refreshed
+2025-11-14 09:18:58,296 - INFO - Fetched 5 products with full details
+2025-11-14 09:18:58,296 - INFO - Products display refreshed with filters
+2025-11-14 09:18:58,296 - INFO - Fetched 1 inventory logs
+2025-11-14 09:18:58,296 - INFO - Retrieved 1 logs from database
+2025-11-14 09:18:58,296 - INFO - Sample log entry: (1, '5 inch Solid Block', 500, '', '2025-11-14 09:17:08'), Length: 5
+2025-11-14 09:18:58,297 - INFO - Enhanced inventory history display refreshed
+2025-11-14 09:18:58,297 - INFO - Fetched 5 stock report records
+2025-11-14 09:18:58,297 - INFO - Fetched 5 stock report records
+2025-11-14 09:18:58,297 - INFO - Fetched 5 stock report records
+2025-11-14 09:18:58,297 - INFO - Fetched 5 stock report records
+2025-11-14 09:18:58,298 - INFO - Stock report generated
+2025-11-14 09:18:58,298 - INFO - Reports refreshed
+2025-11-14 09:18:58,298 - INFO - Fetched 1 recent sales
+2025-11-14 09:18:58,298 - INFO - Recent sales display refreshed
+2025-11-14 09:18:58,298 - INFO - All managers refreshed
+2025-11-14 09:19:02,733 - INFO - Tab animation applied
+2025-11-14 09:19:02,733 - INFO - Inventory tab displayed
+2025-11-14 09:19:06,275 - INFO - Product lookup ID 6: Found
+2025-11-14 09:19:06,275 - INFO - Selected product: sol cement (Stock: 0), Current stock: 0
+2025-11-14 09:19:07,911 - INFO - Cleared placeholder for .!frame2.!frame2.!frame3.!frame2.!frame.!frame.!frame3.!frame.!entry
+2025-11-14 09:19:12,583 - INFO - Set placeholder for .!frame2.!frame2.!frame3.!frame2.!frame.!frame.!frame3.!frame.!entry
+2025-11-14 09:19:12,645 - INFO - Product lookup ID 6: Found
+2025-11-14 09:19:12,645 - INFO - Stock updated for product_id 6, change 1000
+2025-11-14 09:19:14,412 - INFO - Stock updated: Product ID 6, Change 1000, New stock 1000
+2025-11-14 09:19:14,412 - INFO - Set placeholder for .!frame2.!frame2.!frame3.!frame2.!frame.!frame.!frame3.!frame.!entry
+2025-11-14 09:19:14,412 - INFO - Set placeholder for .!frame2.!frame2.!frame3.!frame2.!frame.!frame.!frame4.!entry
+2025-11-14 09:19:14,413 - INFO - Fetched 5 stock records
+2025-11-14 09:19:14,413 - INFO - Current stocks display refreshed with filters
+2025-11-14 09:19:14,413 - INFO - Fetched 5 products
+2025-11-14 09:19:14,413 - INFO - Inventory product dropdown refreshed
+2025-11-14 09:19:14,414 - INFO - Fetched 1 daily sales records for 2025-11-14
+2025-11-14 09:19:14,415 - INFO - Fetched 1 monthly sales records for 2025-11
+2025-11-14 09:19:14,415 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-14 09:19:14,415 - INFO - Fetched 5 products with full details
+2025-11-14 09:19:14,421 - INFO - Fetched 5 products with full details
+2025-11-14 09:19:14,442 - INFO - Fetched 0 daily sales records for 2025-11-08
+2025-11-14 09:19:14,443 - INFO - Fetched 0 daily sales records for 2025-11-09
+2025-11-14 09:19:14,443 - INFO - Fetched 0 daily sales records for 2025-11-10
+2025-11-14 09:19:14,443 - INFO - Fetched 0 daily sales records for 2025-11-11
+2025-11-14 09:19:14,444 - INFO - Fetched 0 daily sales records for 2025-11-12
+2025-11-14 09:19:14,444 - INFO - Fetched 0 daily sales records for 2025-11-13
+2025-11-14 09:19:14,445 - INFO - Fetched 1 daily sales records for 2025-11-14
+2025-11-14 09:19:14,445 - INFO - Fetched 0 monthly sales records for 2025-06
+2025-11-14 09:19:14,446 - INFO - Fetched 0 monthly sales records for 2025-07
+2025-11-14 09:19:14,446 - INFO - Fetched 0 monthly sales records for 2025-08
+2025-11-14 09:19:14,446 - INFO - Fetched 0 monthly sales records for 2025-09
+2025-11-14 09:19:14,447 - INFO - Fetched 0 monthly sales records for 2025-10
+2025-11-14 09:19:14,447 - INFO - Fetched 1 monthly sales records for 2025-11
+2025-11-14 09:19:14,447 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-14 09:19:14,447 - INFO - Fetched 1 recent sales
+2025-11-14 09:19:14,448 - INFO - Fetched 2 inventory logs
+2025-11-14 09:19:14,448 - INFO - Dashboard data refreshed
+2025-11-14 09:19:14,448 - INFO - Fetched 5 stock records
+2025-11-14 09:19:14,448 - INFO - Current stocks display refreshed with filters
+2025-11-14 09:19:14,448 - INFO - Fetched 5 products
+2025-11-14 09:19:14,449 - INFO - Inventory product dropdown refreshed
+2025-11-14 09:19:14,449 - INFO - Fetched 5 products with full details
+2025-11-14 09:19:14,449 - INFO - Products display refreshed with filters
+2025-11-14 09:19:14,449 - INFO - Fetched 2 inventory logs
+2025-11-14 09:19:14,449 - INFO - Retrieved 2 logs from database
+2025-11-14 09:19:14,450 - INFO - Sample log entry: (2, 'sol cement', 1000, '', '2025-11-14 09:19:12'), Length: 5
+2025-11-14 09:19:14,450 - INFO - Enhanced inventory history display refreshed
+2025-11-14 09:19:14,450 - INFO - Fetched 5 stock report records
+2025-11-14 09:19:14,450 - INFO - Fetched 5 stock report records
+2025-11-14 09:19:14,450 - INFO - Fetched 5 stock report records
+2025-11-14 09:19:14,451 - INFO - Fetched 5 stock report records
+2025-11-14 09:19:14,451 - INFO - Stock report generated
+2025-11-14 09:19:14,451 - INFO - Reports refreshed
+2025-11-14 09:19:14,451 - INFO - Fetched 1 recent sales
+2025-11-14 09:19:14,451 - INFO - Recent sales display refreshed
+2025-11-14 09:19:14,451 - INFO - All managers refreshed
+2025-11-14 09:19:16,491 - INFO - Tab animation applied
+2025-11-14 09:19:16,491 - INFO - Products tab displayed
+2025-11-14 09:19:17,598 - INFO - Tab animation applied
+2025-11-14 09:19:17,598 - INFO - Reports tab displayed
+2025-11-14 09:19:33,693 - INFO - Tab animation applied
+2025-11-14 09:19:33,693 - INFO - Inventory History tab displayed
+2025-11-14 09:19:43,289 - INFO - Created card frame: Change Username
+2025-11-14 09:19:43,295 - INFO - Created card frame: Reset Password
+2025-11-14 09:19:43,370 - INFO - Tab animation applied
+2025-11-14 09:19:43,370 - INFO - Account tab displayed
+2025-11-14 09:19:55,146 - INFO - User cancelled logout
+2025-11-14 09:20:08,276 - INFO - Tab animation applied
+2025-11-14 09:20:08,276 - INFO - Fetched 1 daily sales records for 2025-11-14
+2025-11-14 09:20:08,276 - INFO - Fetched 1 monthly sales records for 2025-11
+2025-11-14 09:20:08,276 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-14 09:20:08,276 - INFO - Fetched 5 products with full details
+2025-11-14 09:20:08,291 - INFO - Fetched 5 products with full details
+2025-11-14 09:20:08,307 - INFO - Fetched 0 daily sales records for 2025-11-08
+2025-11-14 09:20:08,307 - INFO - Fetched 0 daily sales records for 2025-11-09
+2025-11-14 09:20:08,308 - INFO - Fetched 0 daily sales records for 2025-11-10
+2025-11-14 09:20:08,308 - INFO - Fetched 0 daily sales records for 2025-11-11
+2025-11-14 09:20:08,308 - INFO - Fetched 0 daily sales records for 2025-11-12
+2025-11-14 09:20:08,308 - INFO - Fetched 0 daily sales records for 2025-11-13
+2025-11-14 09:20:08,308 - INFO - Fetched 1 daily sales records for 2025-11-14
+2025-11-14 09:20:08,308 - INFO - Fetched 0 monthly sales records for 2025-06
+2025-11-14 09:20:08,308 - INFO - Fetched 0 monthly sales records for 2025-07
+2025-11-14 09:20:08,308 - INFO - Fetched 0 monthly sales records for 2025-08
+2025-11-14 09:20:08,309 - INFO - Fetched 0 monthly sales records for 2025-09
+2025-11-14 09:20:08,309 - INFO - Fetched 0 monthly sales records for 2025-10
+2025-11-14 09:20:08,309 - INFO - Fetched 1 monthly sales records for 2025-11
+2025-11-14 09:20:08,309 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-14 09:20:08,309 - INFO - Fetched 1 recent sales
+2025-11-14 09:20:08,309 - INFO - Fetched 2 inventory logs
+2025-11-14 09:20:08,309 - INFO - Dashboard data refreshed
+2025-11-14 09:20:08,310 - INFO - Dashboard tab displayed
+2025-11-14 09:20:19,217 - INFO - Tab animation applied
+2025-11-14 09:20:19,217 - INFO - Inventory History tab displayed
+2025-11-17 12:31:43,363 - INFO - Database connected: blocks_cement.db
+2025-11-17 12:31:43,424 - INFO - Comprehensive modern styles configured
+2025-11-17 12:31:46,653 - INFO - Enhanced modern login frame initialized
+2025-11-17 12:31:46,653 - INFO - Login screen initialized
+2025-11-17 12:31:46,887 - INFO - Cleared placeholder for .!frame.!frame.!frame2.!frame.!entry
+2025-11-17 12:31:55,335 - INFO - Set placeholder for .!frame.!frame.!frame2.!frame.!entry
+2025-11-17 12:31:55,335 - INFO - Cleared placeholder for .!frame.!frame.!frame2.!frame2.!entry
+2025-11-17 12:32:00,044 - INFO - Set placeholder for .!frame.!frame.!frame2.!frame2.!entry
+2025-11-17 12:32:00,227 - INFO - User lookup for admin: Found
+2025-11-17 12:32:00,592 - INFO - Authentication attempt for admin: Success
+2025-11-17 12:32:02,015 - INFO - User admin logged in successfully
+2025-11-17 12:32:02,175 - INFO - Created card frame: Daily Sales (Last 7 Days)
+2025-11-17 12:32:02,183 - INFO - Created card frame: Monthly Sales (Last 6 Months)
+2025-11-17 12:32:02,189 - INFO - Created card frame: Top Products This Year
+2025-11-17 12:32:02,199 - INFO - Created card frame: Recent Sales
+2025-11-17 12:32:02,205 - INFO - Created card frame: Recent Inventory Changes
+2025-11-17 12:32:02,210 - INFO - Fetched 0 daily sales records for 2025-11-17 (category=None)
+2025-11-17 12:32:02,211 - INFO - Fetched 1 monthly sales records for 2025-11 (category=None)
+2025-11-17 12:32:02,212 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-17 12:32:02,213 - INFO - Fetched 5 products with full details
+2025-11-17 12:32:02,214 - INFO - Fetched 5 products with full details
+2025-11-17 12:32:02,246 - INFO - Fetched 0 daily sales records for 2025-11-11 (category=None)
+2025-11-17 12:32:02,247 - INFO - Fetched 0 daily sales records for 2025-11-12 (category=None)
+2025-11-17 12:32:02,247 - INFO - Fetched 0 daily sales records for 2025-11-13 (category=None)
+2025-11-17 12:32:02,247 - INFO - Fetched 1 daily sales records for 2025-11-14 (category=None)
+2025-11-17 12:32:02,248 - INFO - Fetched 0 daily sales records for 2025-11-15 (category=None)
+2025-11-17 12:32:02,248 - INFO - Fetched 0 daily sales records for 2025-11-16 (category=None)
+2025-11-17 12:32:02,248 - INFO - Fetched 0 daily sales records for 2025-11-17 (category=None)
+2025-11-17 12:32:02,248 - INFO - Fetched 0 monthly sales records for 2025-06 (category=None)
+2025-11-17 12:32:02,249 - INFO - Fetched 0 monthly sales records for 2025-07 (category=None)
+2025-11-17 12:32:02,249 - INFO - Fetched 0 monthly sales records for 2025-08 (category=None)
+2025-11-17 12:32:02,249 - INFO - Fetched 0 monthly sales records for 2025-09 (category=None)
+2025-11-17 12:32:02,250 - INFO - Fetched 0 monthly sales records for 2025-10 (category=None)
+2025-11-17 12:32:02,250 - INFO - Fetched 1 monthly sales records for 2025-11 (category=None)
+2025-11-17 12:32:02,250 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-17 12:32:02,251 - INFO - Fetched 1 recent sales
+2025-11-17 12:32:02,252 - INFO - Fetched 2 inventory logs
+2025-11-17 12:32:02,252 - INFO - Dashboard data refreshed
+2025-11-17 12:32:02,252 - INFO - Dashboard initialized
+2025-11-17 12:32:02,252 - INFO - Dashboard manager initialized
+2025-11-17 12:32:02,268 - INFO - Created card frame:  New Sale
+2025-11-17 12:32:02,309 - INFO - Created card frame:  Recent Sales
+2025-11-17 12:32:02,315 - INFO - Fetched 5 products
+2025-11-17 12:32:02,318 - INFO - Product lookup ID 1: Found
+2025-11-17 12:32:02,319 - INFO - Selected product: 5 inch Solid Block (GH₵5.00, Stock: 300), ID: 1
+2025-11-17 12:32:02,319 - INFO - Sales product dropdown refreshed
+2025-11-17 12:32:02,320 - INFO - Fetched 1 recent sales
+2025-11-17 12:32:02,320 - INFO - Recent sales display refreshed
+2025-11-17 12:32:02,320 - INFO - Modern sales tab UI initialized
+2025-11-17 12:32:02,320 - INFO - Sales manager initialized
+2025-11-17 12:32:02,326 - INFO - Fetched 5 products
+2025-11-17 12:32:02,326 - INFO - Fetched 5 products
+2025-11-17 12:32:02,360 - INFO - Created card frame: 📦 Stock Adjustment
+2025-11-17 12:32:02,467 - INFO - Created card frame: 📊 Current Stock Levels
+2025-11-17 12:32:02,489 - INFO - Fetched 5 stock records
+2025-11-17 12:32:02,489 - INFO - Current stocks display refreshed with filters
+2025-11-17 12:32:02,489 - INFO - Fetched 5 products
+2025-11-17 12:32:02,489 - INFO - Inventory product dropdown refreshed
+2025-11-17 12:32:02,490 - INFO - Modern inventory tab UI initialized
+2025-11-17 12:32:02,490 - INFO - Inventory manager initialized
+2025-11-17 12:32:02,497 - INFO - Fetched 5 products with full details
+2025-11-17 12:32:02,498 - INFO - Fetched 5 products with full details
+2025-11-17 12:32:02,573 - INFO - Created card frame: 🏷️ Product Form
+2025-11-17 12:32:02,631 - INFO - Created card frame: 📦 Products Catalog
+2025-11-17 12:32:02,650 - INFO - Fetched 5 products with full details
+2025-11-17 12:32:02,650 - INFO - Products display refreshed with filters
+2025-11-17 12:32:02,650 - INFO - Modern products tab UI initialized
+2025-11-17 12:32:02,650 - INFO - Products manager initialized
+2025-11-17 12:32:03,144 - ERROR - Error initializing managers: 'ReportsManager' object has no attribute '_on_category_changed'
+2025-11-17 12:32:08,615 - INFO - Tab animation applied
+2025-11-17 12:32:08,615 - INFO - Fetched 0 daily sales records for 2025-11-17 (category=None)
+2025-11-17 12:32:08,616 - INFO - Fetched 1 monthly sales records for 2025-11 (category=None)
+2025-11-17 12:32:08,617 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-17 12:32:08,617 - INFO - Fetched 5 products with full details
+2025-11-17 12:32:08,648 - INFO - Fetched 5 products with full details
+2025-11-17 12:32:08,682 - INFO - Fetched 0 daily sales records for 2025-11-11 (category=None)
+2025-11-17 12:32:08,683 - INFO - Fetched 0 daily sales records for 2025-11-12 (category=None)
+2025-11-17 12:32:08,683 - INFO - Fetched 0 daily sales records for 2025-11-13 (category=None)
+2025-11-17 12:32:08,684 - INFO - Fetched 1 daily sales records for 2025-11-14 (category=None)
+2025-11-17 12:32:08,685 - INFO - Fetched 0 daily sales records for 2025-11-15 (category=None)
+2025-11-17 12:32:08,685 - INFO - Fetched 0 daily sales records for 2025-11-16 (category=None)
+2025-11-17 12:32:08,686 - INFO - Fetched 0 daily sales records for 2025-11-17 (category=None)
+2025-11-17 12:32:08,686 - INFO - Fetched 0 monthly sales records for 2025-06 (category=None)
+2025-11-17 12:32:08,686 - INFO - Fetched 0 monthly sales records for 2025-07 (category=None)
+2025-11-17 12:32:08,687 - INFO - Fetched 0 monthly sales records for 2025-08 (category=None)
+2025-11-17 12:32:08,687 - INFO - Fetched 0 monthly sales records for 2025-09 (category=None)
+2025-11-17 12:32:08,688 - INFO - Fetched 0 monthly sales records for 2025-10 (category=None)
+2025-11-17 12:32:08,688 - INFO - Fetched 1 monthly sales records for 2025-11 (category=None)
+2025-11-17 12:32:08,689 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-17 12:32:08,689 - INFO - Fetched 1 recent sales
+2025-11-17 12:32:08,690 - INFO - Fetched 2 inventory logs
+2025-11-17 12:32:08,690 - INFO - Dashboard data refreshed
+2025-11-17 12:32:08,690 - INFO - Dashboard tab displayed
+2025-11-17 12:32:08,690 - INFO - Main application interface initialized
+2025-11-17 12:32:08,691 - WARNING - Login button already destroyed, skipping configure
+2025-11-17 12:32:22,358 - INFO - Tab animation applied
+2025-11-17 12:32:22,359 - INFO - Fetched 5 products with full details
+2025-11-17 12:32:22,360 - INFO - Products display refreshed with filters
+2025-11-17 12:32:22,360 - INFO - Products tab displayed
+2025-11-17 12:32:23,747 - INFO - Tab animation applied
+2025-11-17 12:32:23,747 - INFO - Fetched 5 stock records
+2025-11-17 12:32:23,748 - INFO - Current stocks display refreshed with filters
+2025-11-17 12:32:23,748 - INFO - Fetched 5 products
+2025-11-17 12:32:23,748 - INFO - Inventory product dropdown refreshed
+2025-11-17 12:32:23,748 - INFO - Inventory tab displayed
+2025-11-17 12:32:25,431 - INFO - Tab animation applied
+2025-11-17 12:32:25,431 - INFO - Fetched 5 products
+2025-11-17 12:32:25,431 - INFO - Product lookup ID 1: Found
+2025-11-17 12:32:25,432 - INFO - Selected product: 5 inch Solid Block (GH₵5.00, Stock: 300), ID: 1
+2025-11-17 12:32:25,432 - INFO - Sales product dropdown refreshed
+2025-11-17 12:32:25,432 - INFO - Fetched 1 recent sales
+2025-11-17 12:32:25,432 - INFO - Recent sales display refreshed
+2025-11-17 12:32:25,433 - INFO - Sales tab displayed
+2025-11-17 12:32:36,334 - INFO - User cancelled logout
+2025-11-17 12:32:37,949 - INFO - Tab animation applied
+2025-11-17 12:32:37,949 - INFO - Fetched 5 stock records
+2025-11-17 12:32:37,950 - INFO - Current stocks display refreshed with filters
+2025-11-17 12:32:37,950 - INFO - Fetched 5 products
+2025-11-17 12:32:37,950 - INFO - Inventory product dropdown refreshed
+2025-11-17 12:32:37,950 - INFO - Inventory tab displayed
+2025-11-17 12:32:38,814 - INFO - Tab animation applied
+2025-11-17 12:32:38,815 - INFO - Fetched 0 daily sales records for 2025-11-17 (category=None)
+2025-11-17 12:32:38,815 - INFO - Fetched 1 monthly sales records for 2025-11 (category=None)
+2025-11-17 12:32:38,815 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-17 12:32:38,815 - INFO - Fetched 5 products with full details
+2025-11-17 12:32:38,822 - INFO - Fetched 5 products with full details
+2025-11-17 12:32:38,848 - INFO - Fetched 0 daily sales records for 2025-11-11 (category=None)
+2025-11-17 12:32:38,848 - INFO - Fetched 0 daily sales records for 2025-11-12 (category=None)
+2025-11-17 12:32:38,848 - INFO - Fetched 0 daily sales records for 2025-11-13 (category=None)
+2025-11-17 12:32:38,848 - INFO - Fetched 1 daily sales records for 2025-11-14 (category=None)
+2025-11-17 12:32:38,848 - INFO - Fetched 0 daily sales records for 2025-11-15 (category=None)
+2025-11-17 12:32:38,848 - INFO - Fetched 0 daily sales records for 2025-11-16 (category=None)
+2025-11-17 12:32:38,849 - INFO - Fetched 0 daily sales records for 2025-11-17 (category=None)
+2025-11-17 12:32:38,849 - INFO - Fetched 0 monthly sales records for 2025-06 (category=None)
+2025-11-17 12:32:38,849 - INFO - Fetched 0 monthly sales records for 2025-07 (category=None)
+2025-11-17 12:32:38,849 - INFO - Fetched 0 monthly sales records for 2025-08 (category=None)
+2025-11-17 12:32:38,849 - INFO - Fetched 0 monthly sales records for 2025-09 (category=None)
+2025-11-17 12:32:38,849 - INFO - Fetched 0 monthly sales records for 2025-10 (category=None)
+2025-11-17 12:32:38,849 - INFO - Fetched 1 monthly sales records for 2025-11 (category=None)
+2025-11-17 12:32:38,850 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-17 12:32:38,850 - INFO - Fetched 1 recent sales
+2025-11-17 12:32:38,850 - INFO - Fetched 2 inventory logs
+2025-11-17 12:32:38,850 - INFO - Dashboard data refreshed
+2025-11-17 12:32:38,850 - INFO - Dashboard tab displayed
+2025-11-18 04:21:16,766 - INFO - Database connected: blocks_cement.db
+2025-11-18 04:21:16,787 - INFO - Comprehensive modern styles configured
+2025-11-18 04:21:18,017 - INFO - Enhanced modern login frame initialized
+2025-11-18 04:21:18,018 - INFO - Login screen initialized
+2025-11-18 04:21:18,128 - INFO - Cleared placeholder for .!frame.!frame.!frame2.!frame.!entry
+2025-11-18 04:21:24,917 - INFO - Set placeholder for .!frame.!frame.!frame2.!frame.!entry
+2025-11-18 04:21:24,917 - INFO - Cleared placeholder for .!frame.!frame.!frame2.!frame2.!entry
+2025-11-18 04:21:29,807 - INFO - Set placeholder for .!frame.!frame.!frame2.!frame2.!entry
+2025-11-18 04:21:29,914 - INFO - User lookup for admin: Found
+2025-11-18 04:21:30,234 - INFO - Authentication attempt for admin: Success
+2025-11-18 04:21:33,129 - INFO - User admin logged in successfully
+2025-11-18 04:21:33,242 - INFO - Created card frame: Daily Sales (Last 7 Days)
+2025-11-18 04:21:33,248 - INFO - Created card frame: Monthly Sales (Last 6 Months)
+2025-11-18 04:21:33,253 - INFO - Created card frame: Top Products This Year
+2025-11-18 04:21:33,263 - INFO - Created card frame: Recent Sales
+2025-11-18 04:21:33,268 - INFO - Created card frame: Recent Inventory Changes
+2025-11-18 04:21:33,270 - INFO - Fetched 0 daily sales records for 2025-11-18 (category=None)
+2025-11-18 04:21:33,271 - INFO - Fetched 1 monthly sales records for 2025-11 (category=None)
+2025-11-18 04:21:33,272 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-18 04:21:33,272 - INFO - Fetched 5 products with full details
+2025-11-18 04:21:33,273 - INFO - Fetched 5 products with full details
+2025-11-18 04:21:33,296 - INFO - Fetched 0 daily sales records for 2025-11-12 (category=None)
+2025-11-18 04:21:33,296 - INFO - Fetched 0 daily sales records for 2025-11-13 (category=None)
+2025-11-18 04:21:33,296 - INFO - Fetched 1 daily sales records for 2025-11-14 (category=None)
+2025-11-18 04:21:33,296 - INFO - Fetched 0 daily sales records for 2025-11-15 (category=None)
+2025-11-18 04:21:33,297 - INFO - Fetched 0 daily sales records for 2025-11-16 (category=None)
+2025-11-18 04:21:33,297 - INFO - Fetched 0 daily sales records for 2025-11-17 (category=None)
+2025-11-18 04:21:33,297 - INFO - Fetched 0 daily sales records for 2025-11-18 (category=None)
+2025-11-18 04:21:33,297 - INFO - Fetched 0 monthly sales records for 2025-06 (category=None)
+2025-11-18 04:21:33,297 - INFO - Fetched 0 monthly sales records for 2025-07 (category=None)
+2025-11-18 04:21:33,297 - INFO - Fetched 0 monthly sales records for 2025-08 (category=None)
+2025-11-18 04:21:33,298 - INFO - Fetched 0 monthly sales records for 2025-09 (category=None)
+2025-11-18 04:21:33,298 - INFO - Fetched 0 monthly sales records for 2025-10 (category=None)
+2025-11-18 04:21:33,298 - INFO - Fetched 1 monthly sales records for 2025-11 (category=None)
+2025-11-18 04:21:33,298 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-18 04:21:33,299 - INFO - Fetched 1 recent sales
+2025-11-18 04:21:33,299 - INFO - Fetched 2 inventory logs
+2025-11-18 04:21:33,299 - INFO - Dashboard data refreshed
+2025-11-18 04:21:33,299 - INFO - Dashboard initialized
+2025-11-18 04:21:33,300 - INFO - Dashboard manager initialized
+2025-11-18 04:21:33,313 - INFO - Created card frame:  New Sale
+2025-11-18 04:21:33,351 - INFO - Created card frame:  Recent Sales
+2025-11-18 04:21:33,357 - INFO - Fetched 5 products
+2025-11-18 04:21:33,363 - INFO - Product lookup ID 1: Found
+2025-11-18 04:21:33,364 - INFO - Selected product: 5 inch Solid Block (GH₵5.00, Stock: 300), ID: 1
+2025-11-18 04:21:33,365 - INFO - Sales product dropdown refreshed
+2025-11-18 04:21:33,365 - INFO - Fetched 1 recent sales
+2025-11-18 04:21:33,365 - INFO - Recent sales display refreshed
+2025-11-18 04:21:33,365 - INFO - Modern sales tab UI initialized
+2025-11-18 04:21:33,365 - INFO - Sales manager initialized
+2025-11-18 04:21:33,372 - INFO - Fetched 5 products
+2025-11-18 04:21:33,372 - INFO - Fetched 5 products
+2025-11-18 04:21:33,406 - INFO - Created card frame: 📦 Stock Adjustment
+2025-11-18 04:21:33,503 - INFO - Created card frame: 📊 Current Stock Levels
+2025-11-18 04:21:33,525 - INFO - Fetched 5 stock records
+2025-11-18 04:21:33,526 - INFO - Current stocks display refreshed with filters
+2025-11-18 04:21:33,526 - INFO - Fetched 5 products
+2025-11-18 04:21:33,526 - INFO - Inventory product dropdown refreshed
+2025-11-18 04:21:33,526 - INFO - Modern inventory tab UI initialized
+2025-11-18 04:21:33,526 - INFO - Inventory manager initialized
+2025-11-18 04:21:33,533 - INFO - Fetched 5 products with full details
+2025-11-18 04:21:33,533 - INFO - Fetched 5 products with full details
+2025-11-18 04:21:33,588 - INFO - Created card frame: 🏷️ Product Form
+2025-11-18 04:21:33,629 - INFO - Created card frame: 📦 Products Catalog
+2025-11-18 04:21:33,645 - INFO - Fetched 5 products with full details
+2025-11-18 04:21:33,646 - INFO - Products display refreshed with filters
+2025-11-18 04:21:33,646 - INFO - Modern products tab UI initialized
+2025-11-18 04:21:33,646 - INFO - Products manager initialized
+2025-11-18 04:21:33,966 - INFO - Created card frame:  Quick Reports
+2025-11-18 04:21:33,979 - INFO - Created card frame: Custom Reports
+2025-11-18 04:21:34,019 - INFO - Created card frame:  Report Results
+2025-11-18 04:21:34,028 - INFO - Fetched 5 stock report records
+2025-11-18 04:21:34,029 - INFO - Fetched 5 stock report records
+2025-11-18 04:21:34,030 - INFO - Stock report generated
+2025-11-18 04:21:34,030 - INFO - Modern reports tab UI initialized
+2025-11-18 04:21:34,030 - INFO - Reports manager initialized
+2025-11-18 04:21:34,036 - INFO - Fetched 2 inventory logs
+2025-11-18 04:21:34,042 - INFO - Fetched 2 inventory logs
+2025-11-18 04:21:34,049 - INFO - Fetched 2 inventory logs
+2025-11-18 04:21:34,055 - INFO - Fetched 2 inventory logs
+2025-11-18 04:21:34,092 - INFO - Created card frame: 📋 Adjustment History
+2025-11-18 04:21:34,118 - INFO - Fetched 2 inventory logs
+2025-11-18 04:21:34,118 - INFO - Retrieved 2 logs from database
+2025-11-18 04:21:34,118 - INFO - Sample log entry: (2, 'sol cement', 1000, '', '2025-11-14 09:19:12'), Length: 5
+2025-11-18 04:21:34,118 - INFO - Enhanced inventory history display refreshed
+2025-11-18 04:21:34,119 - INFO - Modern inventory details tab UI initialized
+2025-11-18 04:21:34,119 - INFO - Inventory details manager initialized
+2025-11-18 04:21:34,456 - INFO - Tab animation applied
+2025-11-18 04:21:34,456 - INFO - Fetched 0 daily sales records for 2025-11-18 (category=None)
+2025-11-18 04:21:34,457 - INFO - Fetched 1 monthly sales records for 2025-11 (category=None)
+2025-11-18 04:21:34,457 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-18 04:21:34,458 - INFO - Fetched 5 products with full details
+2025-11-18 04:21:34,478 - INFO - Fetched 5 products with full details
+2025-11-18 04:21:34,504 - INFO - Fetched 0 daily sales records for 2025-11-12 (category=None)
+2025-11-18 04:21:34,505 - INFO - Fetched 0 daily sales records for 2025-11-13 (category=None)
+2025-11-18 04:21:34,505 - INFO - Fetched 1 daily sales records for 2025-11-14 (category=None)
+2025-11-18 04:21:34,505 - INFO - Fetched 0 daily sales records for 2025-11-15 (category=None)
+2025-11-18 04:21:34,505 - INFO - Fetched 0 daily sales records for 2025-11-16 (category=None)
+2025-11-18 04:21:34,506 - INFO - Fetched 0 daily sales records for 2025-11-17 (category=None)
+2025-11-18 04:21:34,506 - INFO - Fetched 0 daily sales records for 2025-11-18 (category=None)
+2025-11-18 04:21:34,506 - INFO - Fetched 0 monthly sales records for 2025-06 (category=None)
+2025-11-18 04:21:34,506 - INFO - Fetched 0 monthly sales records for 2025-07 (category=None)
+2025-11-18 04:21:34,506 - INFO - Fetched 0 monthly sales records for 2025-08 (category=None)
+2025-11-18 04:21:34,507 - INFO - Fetched 0 monthly sales records for 2025-09 (category=None)
+2025-11-18 04:21:34,507 - INFO - Fetched 0 monthly sales records for 2025-10 (category=None)
+2025-11-18 04:21:34,507 - INFO - Fetched 1 monthly sales records for 2025-11 (category=None)
+2025-11-18 04:21:34,507 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-18 04:21:34,507 - INFO - Fetched 1 recent sales
+2025-11-18 04:21:34,508 - INFO - Fetched 2 inventory logs
+2025-11-18 04:21:34,508 - INFO - Dashboard data refreshed
+2025-11-18 04:21:34,508 - INFO - Dashboard tab displayed
+2025-11-18 04:21:34,508 - INFO - Main application interface initialized
+2025-11-18 04:21:34,508 - WARNING - Login button already destroyed, skipping configure
+2025-11-18 04:21:51,226 - INFO - Tab animation applied
+2025-11-18 04:21:51,226 - INFO - Fetched 5 products
+2025-11-18 04:21:51,226 - INFO - Product lookup ID 1: Found
+2025-11-18 04:21:51,227 - INFO - Selected product: 5 inch Solid Block (GH₵5.00, Stock: 300), ID: 1
+2025-11-18 04:21:51,227 - INFO - Sales product dropdown refreshed
+2025-11-18 04:21:51,227 - INFO - Fetched 1 recent sales
+2025-11-18 04:21:51,228 - INFO - Recent sales display refreshed
+2025-11-18 04:21:51,228 - INFO - Sales tab displayed
+2025-11-18 04:21:55,268 - INFO - Tab animation applied
+2025-11-18 04:21:55,268 - INFO - Fetched 5 stock records
+2025-11-18 04:21:55,269 - INFO - Current stocks display refreshed with filters
+2025-11-18 04:21:55,269 - INFO - Fetched 5 products
+2025-11-18 04:21:55,269 - INFO - Inventory product dropdown refreshed
+2025-11-18 04:21:55,269 - INFO - Inventory tab displayed
+2025-11-18 04:21:58,310 - INFO - Tab animation applied
+2025-11-18 04:21:58,310 - INFO - Fetched 5 products with full details
+2025-11-18 04:21:58,310 - INFO - Products display refreshed with filters
+2025-11-18 04:21:58,310 - INFO - Products tab displayed
+2025-11-18 04:22:00,048 - INFO - Tab animation applied
+2025-11-18 04:22:00,048 - INFO - Fetched 5 stock report records
+2025-11-18 04:22:00,049 - INFO - Fetched 5 stock report records
+2025-11-18 04:22:00,049 - INFO - Stock report generated
+2025-11-18 04:22:00,049 - INFO - Reports tab displayed
+2025-11-18 04:22:01,498 - INFO - Tab animation applied
+2025-11-18 04:22:01,499 - INFO - Inventory History tab displayed
+2025-11-18 04:22:04,901 - INFO - Tab animation applied
+2025-11-18 04:22:04,901 - INFO - Fetched 0 daily sales records for 2025-11-18 (category=None)
+2025-11-18 04:22:04,902 - INFO - Fetched 1 monthly sales records for 2025-11 (category=None)
+2025-11-18 04:22:04,902 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-18 04:22:04,903 - INFO - Fetched 5 products with full details
+2025-11-18 04:22:04,911 - INFO - Fetched 5 products with full details
+2025-11-18 04:22:04,933 - INFO - Fetched 0 daily sales records for 2025-11-12 (category=None)
+2025-11-18 04:22:04,934 - INFO - Fetched 0 daily sales records for 2025-11-13 (category=None)
+2025-11-18 04:22:04,934 - INFO - Fetched 1 daily sales records for 2025-11-14 (category=None)
+2025-11-18 04:22:04,934 - INFO - Fetched 0 daily sales records for 2025-11-15 (category=None)
+2025-11-18 04:22:04,934 - INFO - Fetched 0 daily sales records for 2025-11-16 (category=None)
+2025-11-18 04:22:04,934 - INFO - Fetched 0 daily sales records for 2025-11-17 (category=None)
+2025-11-18 04:22:04,935 - INFO - Fetched 0 daily sales records for 2025-11-18 (category=None)
+2025-11-18 04:22:04,935 - INFO - Fetched 0 monthly sales records for 2025-06 (category=None)
+2025-11-18 04:22:04,935 - INFO - Fetched 0 monthly sales records for 2025-07 (category=None)
+2025-11-18 04:22:04,936 - INFO - Fetched 0 monthly sales records for 2025-08 (category=None)
+2025-11-18 04:22:04,936 - INFO - Fetched 0 monthly sales records for 2025-09 (category=None)
+2025-11-18 04:22:04,936 - INFO - Fetched 0 monthly sales records for 2025-10 (category=None)
+2025-11-18 04:22:04,936 - INFO - Fetched 1 monthly sales records for 2025-11 (category=None)
+2025-11-18 04:22:04,937 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-18 04:22:04,937 - INFO - Fetched 1 recent sales
+2025-11-18 04:22:04,937 - INFO - Fetched 2 inventory logs
+2025-11-18 04:22:04,937 - INFO - Dashboard data refreshed
+2025-11-18 04:22:04,937 - INFO - Dashboard tab displayed
+2025-11-18 04:22:05,784 - INFO - Created card frame: Change Username
+2025-11-18 04:22:05,796 - INFO - Created card frame: Change Password
+2025-11-18 04:22:05,887 - INFO - Created card frame: 🗑️ Reset Database to Factory Defaults
+2025-11-18 04:22:06,027 - INFO - Tab animation applied
+2025-11-18 04:22:06,028 - INFO - Account tab displayed
+2025-11-18 04:22:19,558 - INFO - Tab animation applied
+2025-11-18 04:22:19,559 - INFO - Fetched 0 daily sales records for 2025-11-18 (category=None)
+2025-11-18 04:22:19,559 - INFO - Fetched 1 monthly sales records for 2025-11 (category=None)
+2025-11-18 04:22:19,559 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-18 04:22:19,559 - INFO - Fetched 5 products with full details
+2025-11-18 04:22:19,568 - INFO - Fetched 5 products with full details
+2025-11-18 04:22:19,589 - INFO - Fetched 0 daily sales records for 2025-11-12 (category=None)
+2025-11-18 04:22:19,590 - INFO - Fetched 0 daily sales records for 2025-11-13 (category=None)
+2025-11-18 04:22:19,590 - INFO - Fetched 1 daily sales records for 2025-11-14 (category=None)
+2025-11-18 04:22:19,590 - INFO - Fetched 0 daily sales records for 2025-11-15 (category=None)
+2025-11-18 04:22:19,590 - INFO - Fetched 0 daily sales records for 2025-11-16 (category=None)
+2025-11-18 04:22:19,590 - INFO - Fetched 0 daily sales records for 2025-11-17 (category=None)
+2025-11-18 04:22:19,591 - INFO - Fetched 0 daily sales records for 2025-11-18 (category=None)
+2025-11-18 04:22:19,591 - INFO - Fetched 0 monthly sales records for 2025-06 (category=None)
+2025-11-18 04:22:19,591 - INFO - Fetched 0 monthly sales records for 2025-07 (category=None)
+2025-11-18 04:22:19,592 - INFO - Fetched 0 monthly sales records for 2025-08 (category=None)
+2025-11-18 04:22:19,592 - INFO - Fetched 0 monthly sales records for 2025-09 (category=None)
+2025-11-18 04:22:19,592 - INFO - Fetched 0 monthly sales records for 2025-10 (category=None)
+2025-11-18 04:22:19,592 - INFO - Fetched 1 monthly sales records for 2025-11 (category=None)
+2025-11-18 04:22:19,593 - INFO - Fetched 1 yearly product sales records for 2025
+2025-11-18 04:22:19,593 - INFO - Fetched 1 recent sales
+2025-11-18 04:22:19,593 - INFO - Fetched 2 inventory logs
+2025-11-18 04:22:19,593 - INFO - Dashboard data refreshed
+2025-11-18 04:22:19,594 - INFO - Dashboard tab displayed
+2025-11-18 04:22:33,378 - INFO - Tab animation applied
+2025-11-18 04:22:33,379 - INFO - Account tab displayed
+2025-11-18 04:22:47,816 - INFO - User lookup for admin: Found
+2025-11-18 04:22:48,106 - INFO - Authentication attempt for admin: Success
+2025-11-18 04:22:59,844 - INFO - Database backed up to: blocks_cement_backup_20251118_042259.db
+2025-11-18 04:23:00,137 - INFO - Database reset to factory defaults successfully
+2025-11-18 04:23:02,589 - INFO - Database reset performed by user: admin
+2025-11-18 04:23:13,613 - INFO - Database connected: blocks_cement.db
+2025-11-18 04:23:13,633 - INFO - Comprehensive modern styles configured
+2025-11-18 04:23:14,315 - INFO - Enhanced modern login frame initialized
+2025-11-18 04:23:14,315 - INFO - Login screen initialized
+2025-11-18 04:23:14,410 - INFO - Cleared placeholder for .!frame.!frame.!frame2.!frame.!entry
+2025-11-18 04:23:20,887 - INFO - Set placeholder for .!frame.!frame.!frame2.!frame.!entry
+2025-11-18 04:23:20,887 - INFO - Cleared placeholder for .!frame.!frame.!frame2.!frame2.!entry
+2025-11-18 04:23:25,983 - INFO - Set placeholder for .!frame.!frame.!frame2.!frame2.!entry
+2025-11-18 04:23:26,116 - INFO - User lookup for admin: Found
+2025-11-18 04:23:26,394 - INFO - Authentication attempt for admin: Success
+2025-11-18 04:23:27,999 - INFO - User admin logged in successfully
+2025-11-18 04:23:28,094 - INFO - Created card frame: Daily Sales (Last 7 Days)
+2025-11-18 04:23:28,099 - INFO - Created card frame: Monthly Sales (Last 6 Months)
+2025-11-18 04:23:28,102 - INFO - Created card frame: Top Products This Year
+2025-11-18 04:23:28,110 - INFO - Created card frame: Recent Sales
+2025-11-18 04:23:28,114 - INFO - Created card frame: Recent Inventory Changes
+2025-11-18 04:23:28,116 - INFO - Fetched 0 daily sales records for 2025-11-18 (category=None)
+2025-11-18 04:23:28,116 - INFO - Fetched 0 monthly sales records for 2025-11 (category=None)
+2025-11-18 04:23:28,116 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-18 04:23:28,116 - INFO - Fetched 5 products with full details
+2025-11-18 04:23:28,116 - INFO - Fetched 5 products with full details
+2025-11-18 04:23:28,134 - INFO - Fetched 0 daily sales records for 2025-11-12 (category=None)
+2025-11-18 04:23:28,134 - INFO - Fetched 0 daily sales records for 2025-11-13 (category=None)
+2025-11-18 04:23:28,134 - INFO - Fetched 0 daily sales records for 2025-11-14 (category=None)
+2025-11-18 04:23:28,135 - INFO - Fetched 0 daily sales records for 2025-11-15 (category=None)
+2025-11-18 04:23:28,135 - INFO - Fetched 0 daily sales records for 2025-11-16 (category=None)
+2025-11-18 04:23:28,135 - INFO - Fetched 0 daily sales records for 2025-11-17 (category=None)
+2025-11-18 04:23:28,135 - INFO - Fetched 0 daily sales records for 2025-11-18 (category=None)
+2025-11-18 04:23:28,135 - INFO - Fetched 0 monthly sales records for 2025-06 (category=None)
+2025-11-18 04:23:28,135 - INFO - Fetched 0 monthly sales records for 2025-07 (category=None)
+2025-11-18 04:23:28,135 - INFO - Fetched 0 monthly sales records for 2025-08 (category=None)
+2025-11-18 04:23:28,136 - INFO - Fetched 0 monthly sales records for 2025-09 (category=None)
+2025-11-18 04:23:28,136 - INFO - Fetched 0 monthly sales records for 2025-10 (category=None)
+2025-11-18 04:23:28,136 - INFO - Fetched 0 monthly sales records for 2025-11 (category=None)
+2025-11-18 04:23:28,136 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-18 04:23:28,136 - INFO - Fetched 0 recent sales
+2025-11-18 04:23:28,136 - INFO - Fetched 0 inventory logs
+2025-11-18 04:23:28,136 - INFO - Dashboard data refreshed
+2025-11-18 04:23:28,136 - INFO - Dashboard initialized
+2025-11-18 04:23:28,136 - INFO - Dashboard manager initialized
+2025-11-18 04:23:28,146 - INFO - Created card frame:  New Sale
+2025-11-18 04:23:28,176 - INFO - Created card frame:  Recent Sales
+2025-11-18 04:23:28,180 - INFO - Fetched 5 products
+2025-11-18 04:23:28,182 - INFO - Product lookup ID 4: Found
+2025-11-18 04:23:28,182 - INFO - Selected product: Cement Bag 25kg (GH₵25.00, Stock: 0), ID: 4
+2025-11-18 04:23:28,182 - INFO - Sales product dropdown refreshed
+2025-11-18 04:23:28,182 - INFO - Fetched 0 recent sales
+2025-11-18 04:23:28,182 - INFO - Recent sales display refreshed
+2025-11-18 04:23:28,183 - INFO - Modern sales tab UI initialized
+2025-11-18 04:23:28,183 - INFO - Sales manager initialized
+2025-11-18 04:23:28,187 - INFO - Fetched 5 products
+2025-11-18 04:23:28,187 - INFO - Fetched 5 products
+2025-11-18 04:23:28,207 - INFO - Created card frame: 📦 Stock Adjustment
+2025-11-18 04:23:28,273 - INFO - Created card frame: 📊 Current Stock Levels
+2025-11-18 04:23:28,291 - INFO - Fetched 5 stock records
+2025-11-18 04:23:28,292 - INFO - Current stocks display refreshed with filters
+2025-11-18 04:23:28,292 - INFO - Fetched 5 products
+2025-11-18 04:23:28,292 - INFO - Inventory product dropdown refreshed
+2025-11-18 04:23:28,292 - INFO - Modern inventory tab UI initialized
+2025-11-18 04:23:28,292 - INFO - Inventory manager initialized
+2025-11-18 04:23:28,296 - INFO - Fetched 5 products with full details
+2025-11-18 04:23:28,296 - INFO - Fetched 5 products with full details
+2025-11-18 04:23:28,330 - INFO - Created card frame: 🏷️ Product Form
+2025-11-18 04:23:28,366 - INFO - Created card frame: 📦 Products Catalog
+2025-11-18 04:23:28,384 - INFO - Fetched 5 products with full details
+2025-11-18 04:23:28,384 - INFO - Products display refreshed with filters
+2025-11-18 04:23:28,385 - INFO - Modern products tab UI initialized
+2025-11-18 04:23:28,385 - INFO - Products manager initialized
+2025-11-18 04:23:28,588 - INFO - Created card frame:  Quick Reports
+2025-11-18 04:23:28,595 - INFO - Created card frame: Custom Reports
+2025-11-18 04:23:28,617 - INFO - Created card frame:  Report Results
+2025-11-18 04:23:28,622 - INFO - Fetched 5 stock report records
+2025-11-18 04:23:28,623 - INFO - Fetched 5 stock report records
+2025-11-18 04:23:28,623 - INFO - Stock report generated
+2025-11-18 04:23:28,624 - INFO - Modern reports tab UI initialized
+2025-11-18 04:23:28,624 - INFO - Reports manager initialized
+2025-11-18 04:23:28,628 - INFO - Fetched 0 inventory logs
+2025-11-18 04:23:28,632 - INFO - Fetched 0 inventory logs
+2025-11-18 04:23:28,637 - INFO - Fetched 0 inventory logs
+2025-11-18 04:23:28,641 - INFO - Fetched 0 inventory logs
+2025-11-18 04:23:28,657 - INFO - Created card frame: 📋 Adjustment History
+2025-11-18 04:23:28,675 - INFO - Fetched 0 inventory logs
+2025-11-18 04:23:28,675 - INFO - Retrieved 0 logs from database
+2025-11-18 04:23:28,675 - INFO - Enhanced inventory history display refreshed
+2025-11-18 04:23:28,675 - INFO - Modern inventory details tab UI initialized
+2025-11-18 04:23:28,676 - INFO - Inventory details manager initialized
+2025-11-18 04:23:28,962 - INFO - Tab animation applied
+2025-11-18 04:23:28,963 - INFO - Fetched 0 daily sales records for 2025-11-18 (category=None)
+2025-11-18 04:23:28,963 - INFO - Fetched 0 monthly sales records for 2025-11 (category=None)
+2025-11-18 04:23:28,963 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-18 04:23:28,963 - INFO - Fetched 5 products with full details
+2025-11-18 04:23:28,980 - INFO - Fetched 5 products with full details
+2025-11-18 04:23:28,997 - INFO - Fetched 0 daily sales records for 2025-11-12 (category=None)
+2025-11-18 04:23:28,997 - INFO - Fetched 0 daily sales records for 2025-11-13 (category=None)
+2025-11-18 04:23:28,998 - INFO - Fetched 0 daily sales records for 2025-11-14 (category=None)
+2025-11-18 04:23:28,998 - INFO - Fetched 0 daily sales records for 2025-11-15 (category=None)
+2025-11-18 04:23:28,998 - INFO - Fetched 0 daily sales records for 2025-11-16 (category=None)
+2025-11-18 04:23:28,998 - INFO - Fetched 0 daily sales records for 2025-11-17 (category=None)
+2025-11-18 04:23:28,998 - INFO - Fetched 0 daily sales records for 2025-11-18 (category=None)
+2025-11-18 04:23:28,998 - INFO - Fetched 0 monthly sales records for 2025-06 (category=None)
+2025-11-18 04:23:28,998 - INFO - Fetched 0 monthly sales records for 2025-07 (category=None)
+2025-11-18 04:23:28,998 - INFO - Fetched 0 monthly sales records for 2025-08 (category=None)
+2025-11-18 04:23:28,998 - INFO - Fetched 0 monthly sales records for 2025-09 (category=None)
+2025-11-18 04:23:28,999 - INFO - Fetched 0 monthly sales records for 2025-10 (category=None)
+2025-11-18 04:23:28,999 - INFO - Fetched 0 monthly sales records for 2025-11 (category=None)
+2025-11-18 04:23:28,999 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-18 04:23:28,999 - INFO - Fetched 0 recent sales
+2025-11-18 04:23:28,999 - INFO - Fetched 0 inventory logs
+2025-11-18 04:23:28,999 - INFO - Dashboard data refreshed
+2025-11-18 04:23:28,999 - INFO - Dashboard tab displayed
+2025-11-18 04:23:28,999 - INFO - Main application interface initialized
+2025-11-18 04:23:28,999 - WARNING - Login button already destroyed, skipping configure
+2025-11-18 04:23:41,212 - INFO - Tab animation applied
+2025-11-18 04:23:41,212 - INFO - Fetched 5 products with full details
+2025-11-18 04:23:41,212 - INFO - Products display refreshed with filters
+2025-11-18 04:23:41,212 - INFO - Products tab displayed
+2025-11-18 04:23:52,579 - INFO - Cleared placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame.!entry
+2025-11-18 04:23:52,580 - INFO - Cleared placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame2.!frame2.!entry
+2025-11-18 04:23:52,580 - INFO - Cleared placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame3.!frame.!entry
+2025-11-18 04:23:52,580 - INFO - Selected product for edit: ID 4
+2025-11-18 04:24:10,823 - INFO - Cleared placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame3.!frame.!entry
+2025-11-18 04:24:14,952 - INFO - Set placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame3.!frame.!entry
+2025-11-18 04:24:15,036 - INFO - Product updated: ID 4
+2025-11-18 04:24:16,619 - INFO - Product updated: ID 4
+2025-11-18 04:24:16,619 - INFO - Set placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame.!entry
+2025-11-18 04:24:16,620 - INFO - Set placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame2.!frame2.!entry
+2025-11-18 04:24:16,620 - INFO - Set placeholder for .!frame2.!frame2.!frame4.!frame2.!frame.!frame.!frame3.!frame.!entry
+2025-11-18 04:24:16,620 - INFO - Product form cleared
+2025-11-18 04:24:16,620 - INFO - Fetched 5 products with full details
+2025-11-18 04:24:16,620 - INFO - Products display refreshed with filters
+2025-11-18 04:24:16,620 - INFO - Fetched 0 daily sales records for 2025-11-18 (category=None)
+2025-11-18 04:24:16,621 - INFO - Fetched 0 monthly sales records for 2025-11 (category=None)
+2025-11-18 04:24:16,621 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-18 04:24:16,622 - INFO - Fetched 5 products with full details
+2025-11-18 04:24:16,628 - INFO - Fetched 5 products with full details
+2025-11-18 04:24:16,651 - INFO - Fetched 0 daily sales records for 2025-11-12 (category=None)
+2025-11-18 04:24:16,652 - INFO - Fetched 0 daily sales records for 2025-11-13 (category=None)
+2025-11-18 04:24:16,652 - INFO - Fetched 0 daily sales records for 2025-11-14 (category=None)
+2025-11-18 04:24:16,652 - INFO - Fetched 0 daily sales records for 2025-11-15 (category=None)
+2025-11-18 04:24:16,652 - INFO - Fetched 0 daily sales records for 2025-11-16 (category=None)
+2025-11-18 04:24:16,653 - INFO - Fetched 0 daily sales records for 2025-11-17 (category=None)
+2025-11-18 04:24:16,653 - INFO - Fetched 0 daily sales records for 2025-11-18 (category=None)
+2025-11-18 04:24:16,653 - INFO - Fetched 0 monthly sales records for 2025-06 (category=None)
+2025-11-18 04:24:16,653 - INFO - Fetched 0 monthly sales records for 2025-07 (category=None)
+2025-11-18 04:24:16,653 - INFO - Fetched 0 monthly sales records for 2025-08 (category=None)
+2025-11-18 04:24:16,654 - INFO - Fetched 0 monthly sales records for 2025-09 (category=None)
+2025-11-18 04:24:16,654 - INFO - Fetched 0 monthly sales records for 2025-10 (category=None)
+2025-11-18 04:24:16,654 - INFO - Fetched 0 monthly sales records for 2025-11 (category=None)
+2025-11-18 04:24:16,654 - INFO - Fetched 0 yearly product sales records for 2025
+2025-11-18 04:24:16,654 - INFO - Fetched 0 recent sales
+2025-11-18 04:24:16,655 - INFO - Fetched 0 inventory logs
+2025-11-18 04:24:16,655 - INFO - Dashboard data refreshed
+2025-11-18 04:24:16,655 - INFO - Fetched 5 stock records
+2025-11-18 04:24:16,655 - INFO - Current stocks display refreshed with filters
+2025-11-18 04:24:16,656 - INFO - Fetched 5 products
+2025-11-18 04:24:16,656 - INFO - Inventory product dropdown refreshed
+2025-11-18 04:24:16,656 - INFO - Fetched 5 products with full details
+2025-11-18 04:24:16,656 - INFO - Products display refreshed with filters
+2025-11-18 04:24:16,657 - INFO - Fetched 0 inventory logs
+2025-11-18 04:24:16,657 - INFO - Retrieved 0 logs from database
+2025-11-18 04:24:16,657 - INFO - Enhanced inventory history display refreshed
+2025-11-18 04:24:16,657 - INFO - Fetched 5 stock report records
+2025-11-18 04:24:16,658 - INFO - Fetched 5 stock report records
+2025-11-18 04:24:16,659 - INFO - Stock report generated
+2025-11-18 04:24:16,659 - INFO - Reports refreshed
+2025-11-18 04:24:16,659 - INFO - Fetched 0 recent sales
+2025-11-18 04:24:16,659 - INFO - Recent sales display refreshed
+2025-11-18 04:24:16,659 - INFO - All managers refreshed
+2025-11-18 04:24:16,659 - INFO - Data change notification handled: all managers refreshed
+2025-11-18 04:24:16,710 - INFO - Toast shown: Data synced across tabs
+2025-11-18 04:24:23,050 - INFO - Tab animation applied
+2025-11-18 04:24:23,051 - INFO - Fetched 5 stock records
+2025-11-18 04:24:23,051 - INFO - Current stocks display refreshed with filters
+2025-11-18 04:24:23,051 - INFO - Fetched 5 products
+2025-11-18 04:24:23,051 - INFO - Inventory product dropdown refreshed
+2025-11-18 04:24:23,051 - INFO - Inventory tab displayed
+2025-11-18 04:24:28,505 - INFO - Tab animation applied
+2025-11-18 04:24:28,505 - INFO - Fetched 5 products
+2025-11-18 04:24:28,505 - INFO - Product lookup ID 4: Found
+2025-11-18 04:24:28,506 - INFO - Selected product: Cement Bag 25kg (GH₵90.00, Stock: 0), ID: 4
+2025-11-18 04:24:28,506 - INFO - Sales product dropdown refreshed
+2025-11-18 04:24:28,506 - INFO - Fetched 0 recent sales
+2025-11-18 04:24:28,506 - INFO - Recent sales display refreshed
+2025-11-18 04:24:28,506 - INFO - Sales tab displayed

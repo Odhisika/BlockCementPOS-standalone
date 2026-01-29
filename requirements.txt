@@ -1,0 +1,6 @@
+ttkbootstrap>=1.10
+bcrypt>=4.0
+openpyxl>=3.1
+# Optional (for building a Windows executable)
+pyinstaller>=6.4
+
